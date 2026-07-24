@@ -1,0 +1,60 @@
+---
+import '../styles/global.css';
+import { getIdentity, getContact } from '../data/portfolio';
+
+interface Props {
+  title?: string;
+  description?: string;
+}
+
+const identity = getIdentity();
+const contact = getContact();
+
+const {
+  title = `${identity.fullName} — ${identity.professionalTitle}`,
+  description = `Portfolio of ${identity.fullName}, a ${identity.professionalTitle} based in ${contact.location}.`,
+} = Astro.props;
+
+// Prevent FOUC: set default theme before CSS loads.
+// Inline script runs synchronously, no flash of unstyled content.
+const themeBootstrap = `
+  (function() {
+    try {
+      document.documentElement.setAttribute('data-theme', 'theme1');
+    } catch (e) {}
+  })();
+`;
+---
+
+<!doctype html>
+<html lang="en" data-theme="theme1">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="generator" content={Astro.generator} />
+
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    <meta name="author" content={identity.fullName} />
+
+    {/* Open Graph */}
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:locale" content="en_US" />
+
+    {/* Twitter */}
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={title} />
+    <meta name="twitter:description" content={description} />
+
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="canonical" href={contact.website} />
+
+    {/* Bootstrap theme to prevent FOUC */}
+    <script is:inline set:html={themeBootstrap} />
+  </head>
+  <body class="min-h-screen antialiased">
+    <slot />
+  </body>
+</html>

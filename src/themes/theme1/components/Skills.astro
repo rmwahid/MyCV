@@ -1,0 +1,26 @@
+---
+import { getSkills } from '../../../data/portfolio';
+
+const skills = getSkills();
+---
+
+<section id="skills" class="mx-auto max-w-content px-6 py-16 scroll-mt-20">
+  <h2 class="font-mono text-xs uppercase tracking-widest text-paper-dim mb-8">
+    Skills
+  </h2>
+
+  <div class="space-y-6">
+    {skills.technical.map((cat) => (
+      <div>
+        <h3 class="font-mono text-xs text-paper-dim mb-2">{cat.category}</h3>
+        <ul class="flex flex-wrap gap-2">
+          {cat.items.map((item) => (
+            <li class="font-mono text-xs text-paper-muted border border-ink-800 rounded px-2 py-1 hover:border-paper-dim hover:text-paper transition-colors">
+              {item}
+            </li>
+          ))}
+        </ul>
+      </div>
+    ))}
+  </div>
+</section>

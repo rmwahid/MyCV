@@ -1,0 +1,36 @@
+---
+import Layout from '../layouts/Layout.astro';
+
+// Theme 1 components
+import TOC from '../themes/theme1/components/TOC.astro';
+import Hero from '../themes/theme1/components/Hero.astro';
+import Experience from '../themes/theme1/components/Experience.astro';
+import Skills from '../themes/theme1/components/Skills.astro';
+import Education from '../themes/theme1/components/Education.astro';
+import Contact from '../themes/theme1/components/Contact.astro';
+import Footer from '../themes/theme1/components/Footer.astro';
+
+// Theme 2 components
+import Theme2Content from '../themes/theme2/ThemeContent.astro';
+---
+
+<Layout>
+  {/* ============ THEME 1 ============ */}
+  <div class="theme1-only">
+    <TOC />
+
+    <div class="pb-16">
+      <main>
+        <Hero />
+        <Experience />
+        <Skills />
+        <Education />
+        <Contact />
+      </main>
+      <Footer />
+    </div>
+  </div>
+
+  {/* ============ THEME 2 ============ */}
+  <Theme2Content />
+</Layout>

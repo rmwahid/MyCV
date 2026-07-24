@@ -1,0 +1,27 @@
+---
+import {
+  countProjects,
+  countAchievements,
+  countSkillItems,
+} from '../../../data/portfolio';
+
+const stats = [
+  { label: 'Projects', value: countProjects(), suffix: '' },
+  { label: 'Achievements', value: countAchievements(), suffix: '' },
+  { label: 'Tools / Libs / Frameworks', value: countSkillItems(), suffix: '' },
+];
+---
+
+<div class="grid grid-cols-3 gap-3">
+  {stats.map((stat) => (
+    <div class="border border-ink-800 rounded-md p-4 hover:border-paper-dim transition-colors">
+      <div class="flex items-baseline gap-0.5">
+        <span class="text-3xl font-bold text-paper tabular-nums">{stat.value}</span>
+        <span class="text-xl font-bold text-accent">{stat.suffix}</span>
+      </div>
+      <p class="mt-1 font-mono text-[10px] uppercase tracking-widest text-paper-dim">
+        {stat.label}
+      </p>
+    </div>
+  ))}
+</div>

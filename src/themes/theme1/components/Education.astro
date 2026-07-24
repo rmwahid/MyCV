@@ -1,0 +1,26 @@
+---
+import { getEducation } from '../../../data/portfolio';
+
+const education = getEducation();
+---
+
+<section id="education" class="mx-auto max-w-content px-6 py-16 scroll-mt-20">
+  <h2 class="font-mono text-xs uppercase tracking-widest text-paper-dim mb-6">
+    Education
+  </h2>
+
+  <ul class="space-y-6">
+    {education.map((edu) => (
+      <li>
+        <div class="flex items-baseline justify-between gap-4">
+          <h3 class="text-base font-semibold text-paper">{edu.institution}</h3>
+          <span class="font-mono text-xs text-paper-dim shrink-0">{edu.year}</span>
+        </div>
+        <p class="mt-1 text-sm text-paper-muted">{edu.degree}</p>
+        <p class="mt-1 font-mono text-xs text-paper-dim">
+          GPA {edu.gpa.toFixed(2)} · TOEFL {edu.toefl}
+        </p>
+      </li>
+    ))}
+  </ul>
+</section>

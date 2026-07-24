@@ -1,0 +1,77 @@
+---
+import { getExperiences, formatPeriod } from '../../../data/portfolio';
+
+const experiences = getExperiences();
+
+const toYear = (period: string): number => {
+  const [y, m] = period.split('-').map(Number);
+  return y + (m - 1) / 12;
+};
+
+const now = new Date();
+const currentYearDecimal = now.getFullYear() + now.getMonth() / 12;
+
+const sorted = [...experiences].sort(
+  (a, b) => toYear(a.periodStart) - toYear(b.periodStart),
+);
+
+const minYear = Math.floor(toYear(sorted[0].periodStart));
+const maxYear = Math.ceil(Math.max(currentYearDecimal, ...sorted.map((e) => toYear(e.periodEnd || `${now.getFullYear()}-${String(now.getMonth() + 1).padStart(2, '0')}`))));
+const yearSpan = maxYear - minYear || 1;
+
+const bars = sorted.map((exp) => {
+  const start = toYear(exp.periodStart);
+  const end = exp.periodEnd ? toYear(exp.periodEnd) : currentYearDecimal;
+  return {
+    company: exp.company,
+    role: exp.role,
+    left: ((start - minYear) / yearSpan) * 100,
+    width: Math.max(((end - start) / yearSpan) * 100, 3),
+    startLabel: formatPeriod(exp.periodStart),
+    endLabel: formatPeriod(exp.periodEnd),
+    current: exp.current,
+  };
+});
+
+const yearTicks: number[] = [];
+for (let y = minYear; y <= maxYear; y += 2) yearTicks.push(y);
+---
+
+<div class="space-y-1">
+  <div class="relative h-4 mb-2 ml-44">
+    {yearTicks.map((year) => (
+      <span
+        class="absolute font-mono text-[10px] text-paper-dim -translate-x-1/2"
+        style={`left: ${((year - minYear) / yearSpan) * 100}%`}
+      >
+        {year}
+      </span>
+    ))}
+  </div>
+
+  <div class="space-y-2">
+    {bars.map((bar) => (
+      <div class="flex items-center gap-3 group">
+        <div class="w-44 shrink-0 text-right">
+          <p class="text-xs text-paper truncate group-hover:text-accent transition-colors">
+            {bar.company.replace(/^PT\.\s*/i, '').replace(/^CV\.\s*/i, '').replace(/^RnD\s*/i, 'RnD ')}
+          </p>
+          <p class="font-mono text-[10px] text-paper-dim">{bar.role}</p>
+        </div>
+        <div class="flex-1 relative h-6 bg-ink-900/50 rounded-sm">
+          <div
+            class={`absolute h-full rounded-sm border transition-all ${bar.current ? 'bg-accent/20 border-accent' : 'bg-ink-800 border-paper-dim/30'} group-hover:${bar.current ? 'bg-accent/30' : 'bg-ink-700'}`}
+            style={`left: ${bar.left}%; width: ${bar.width}%`}
+            title={`${bar.startLabel} — ${bar.endLabel}`}
+          />
+          <span
+            class="absolute top-1/2 -translate-y-1/2 font-mono text-[9px] text-paper-muted px-1 whitespace-nowrap"
+            style={`left: ${bar.left}%; transform: translate(${bar.left > 70 ? 'calc(-100% - 4px)' : '4px'}, -50%)`}
+          >
+            {bar.startLabel.split(' ')[1]}—{bar.endLabel === 'Present' ? 'Now' : bar.endLabel.split(' ')[1]}
+          </span>
+        </div>
+      </div>
+    ))}
+  </div>
+</div>

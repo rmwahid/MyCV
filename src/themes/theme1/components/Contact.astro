@@ -1,0 +1,36 @@
+---
+import { getContact } from '../../../data/portfolio';
+import DownloadButtons from './DownloadButtons.astro';
+
+const contact = getContact();
+
+const links: { label: string; href: string; display: string }[] = [
+  { label: 'email', href: `mailto:${contact.email}`, display: contact.email },
+  { label: 'github', href: contact.github, display: contact.github.replace('https://', '') },
+  { label: 'linkedin', href: contact.linkedin, display: 'LinkedIn' },
+  { label: 'website', href: contact.website, display: contact.website.replace('https://', '') },
+];
+---
+
+<section id="contact" class="mx-auto max-w-content px-6 py-16 scroll-mt-20">
+  <h2 class="font-mono text-xs uppercase tracking-widest text-paper-dim mb-6">
+    Contact
+  </h2>
+  <ul class="space-y-2 font-mono text-sm">
+    {links.map(({ label, href, display }) => (
+      <li class="flex gap-4">
+        <span class="text-paper-dim w-20 shrink-0">{label}</span>
+        <a
+          href={href}
+          class="text-paper-muted hover:text-accent transition-colors underline-offset-4 hover:underline"
+        >
+          {display}
+        </a>
+      </li>
+    ))}
+  </ul>
+
+  <div class="mt-8">
+    <DownloadButtons />
+  </div>
+</section>

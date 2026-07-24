@@ -1,0 +1,42 @@
+---
+import { getIdentity, getContact } from '../../data/portfolio';
+import ThemeSwitcher from '../theme1/components/ThemeSwitcher.astro';
+
+const identity = getIdentity();
+const contact = getContact();
+---
+
+<div class="theme2-only min-h-screen flex flex-col">
+  <header class="mx-auto max-w-content w-full px-6 pt-10 pb-4 flex items-center justify-between">
+    <a href="/" class="font-mono text-sm tracking-tight text-paper hover:text-accent transition-colors">
+      rm
+    </a>
+    <ThemeSwitcher />
+  </header>
+
+  <main class="flex-1 flex flex-col items-center justify-center px-6 text-center">
+    <p class="font-mono text-xs uppercase tracking-widest text-accent mb-4">
+      Theme 2
+    </p>
+    <h1 class="text-3xl sm:text-4xl font-bold tracking-tight text-paper">
+      In Development
+    </h1>
+    <p class="mt-6 max-w-md text-base leading-relaxed text-paper-muted">
+      A second theme is being designed. Switch back to Theme 1 to view the
+      full portfolio of {identity.fullName}.
+    </p>
+    <div class="mt-8 font-mono text-xs text-paper-dim">
+      {contact.location}
+      <span aria-hidden="true"> · </span>
+      <a href={`mailto:${contact.email}`} class="hover:text-accent transition-colors">
+        {contact.email}
+      </a>
+    </div>
+  </main>
+
+  <footer class="mx-auto max-w-content w-full px-6 py-8 text-center">
+    <p class="font-mono text-[10px] text-paper-dim">
+      Check back soon.
+    </p>
+  </footer>
+</div>

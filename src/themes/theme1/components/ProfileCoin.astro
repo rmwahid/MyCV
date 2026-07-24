@@ -1,0 +1,100 @@
+<div class="profile-coin-wrapper shrink-0" data-profile-coin>
+  <button
+    type="button"
+    class="profile-coin"
+    aria-label="Flip profile picture"
+    data-coin-button
+  >
+    <div class="coin-inner">
+      <div class="coin-face coin-front">
+        <img src="/pp1.png" alt="Profile" loading="eager" width="80" height="80" />
+      </div>
+      <div class="coin-face coin-back">
+        <img src="/pp2.jpg" alt="Profile (alternate)" loading="lazy" width="80" height="80" />
+      </div>
+    </div>
+  </button>
+</div>
+
+<style>
+  .profile-coin-wrapper {
+    perspective: 600px;
+    width: 80px;
+    height: 80px;
+  }
+
+  .profile-coin {
+    width: 100%;
+    height: 100%;
+    cursor: pointer;
+    border: none;
+    background: transparent;
+    padding: 0;
+    border-radius: 9999px;
+  }
+
+  .coin-inner {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    transform-style: preserve-3d;
+    transition: transform 0.6s cubic-bezier(0.4, 0.2, 0.2, 1);
+  }
+
+  .profile-coin[data-flipped='true'] .coin-inner {
+    transform: rotateY(180deg);
+  }
+
+  .coin-face {
+    position: absolute;
+    inset: 0;
+    backface-visibility: hidden;
+    -webkit-backface-visibility: hidden;
+    border-radius: 9999px;
+    overflow: hidden;
+    border: 1px solid var(--c-ink-800);
+  }
+
+  .coin-face img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: top center;
+    display: block;
+  }
+
+  .coin-back {
+    transform: rotateY(180deg);
+  }
+
+  .profile-coin:hover .coin-inner {
+    transform: scale(1.04);
+  }
+
+  .profile-coin[data-flipped='true']:hover .coin-inner {
+    transform: rotateY(180deg) scale(1.04);
+  }
+
+  .profile-coin:focus-visible {
+    outline: 2px solid var(--c-accent);
+    outline-offset: 2px;
+  }
+</style>
+
+<script>
+  const setupProfileCoin = () => {
+    const button = document.querySelector<HTMLButtonElement>('[data-coin-button]');
+    if (!button) return;
+    if (button.dataset.bound === 'true') return;
+    button.dataset.bound = 'true';
+
+    button.addEventListener('click', () => {
+      const flipped = button.dataset.flipped === 'true';
+      button.dataset.flipped = flipped ? 'false' : 'true';
+      button.setAttribute('aria-pressed', String(!flipped));
+    });
+  };
+
+  document.addEventListener('astro:page-load', setupProfileCoin);
+  setupProfileCoin();
+</script>

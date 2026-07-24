@@ -1,0 +1,178 @@
+---
+const tocTop = [
+  { id: 'hero', label: 'About' },
+  { id: 'experience', label: 'Experience' },
+  { id: 'skills', label: 'Skills' },
+  { id: 'education', label: 'Education' },
+  { id: 'contact', label: 'Contact' },
+];
+---
+
+<nav
+  aria-label="Section navigation"
+  class="theme1-only hidden lg:flex fixed right-6 top-1/2 -translate-y-1/2 z-30 flex-col items-center gap-4"
+>
+  {tocTop.map((item) => (
+    <a
+      href={`#${item.id}`}
+      data-toc={item.id}
+      aria-label={item.label}
+      class="toc-link group relative flex items-center justify-center w-4 h-4"
+    >
+      <span class="pointer-events-none absolute right-6 font-mono text-[10px] uppercase tracking-widest text-paper-dim opacity-0 group-hover:opacity-100 transition-opacity whitespace-nowrap">
+        {item.label}
+      </span>
+      <span class="dot block w-1.5 h-1.5 rounded-full bg-paper-muted transition-all duration-200 group-hover:bg-paper group-hover:scale-150"></span>
+    </a>
+  ))}
+</nav>
+
+<nav
+  aria-label="Section navigation"
+  class="theme1-only lg:hidden sticky top-0 z-30 bg-ink-950/95 backdrop-blur-sm border-b border-ink-800"
+>
+  <div class="flex gap-4 px-6 py-3 overflow-x-auto scrollbar-hide">
+    {tocTop.map((item) => (
+      <a
+        href={`#${item.id}`}
+        data-toc={item.id}
+        class="toc-link shrink-0 font-mono text-xs uppercase tracking-wider text-paper-muted hover:text-paper transition-colors"
+      >
+        {item.label}
+      </a>
+    ))}
+  </div>
+</nav>
+
+<style>
+  :global(.toc-link.active .dot) {
+    background-color: var(--c-accent);
+    transform: scale(1.6);
+  }
+
+  :global(.toc-link.active) {
+    color: var(--c-accent) !important;
+  }
+
+  .scrollbar-hide {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+  .scrollbar-hide::-webkit-scrollbar {
+    display: none;
+  }
+</style>
+
+<script>
+  const setupScrollSpy = () => {
+    const links = Array.from(document.querySelectorAll<HTMLAnchorElement>('.toc-link'));
+    if (links.length === 0) return;
+
+    const linkMap = new Map<string, HTMLAnchorElement[]>();
+    for (const link of links) {
+      const id = link.dataset.toc;
+      if (!id) continue;
+      if (!linkMap.has(id)) linkMap.set(id, []);
+      linkMap.get(id)!.push(link);
+    }
+
+    const targets = Array.from(linkMap.keys())
+      .map((id) => document.getElementById(id))
+      .filter((el): el is HTMLElement => el !== null);
+
+    if (targets.length === 0) return;
+
+    const setActive = (id: string | null) => {
+      links.forEach((l) => l.classList.remove('active'));
+      if (!id) return;
+      const matching = linkMap.get(id) || [];
+      matching.forEach((l) => l.classList.add('active'));
+    };
+
+    const visibleSections = new Set<string>();
+
+    const updateActive = () => {
+      let topmost: string | null = null;
+      let topmostTop = Infinity;
+      for (const id of visibleSections) {
+        const el = document.getElementById(id);
+        if (!el) continue;
+        const rect = el.getBoundingClientRect();
+        if (rect.top < topmostTop) {
+          topmostTop = rect.top;
+          topmost = id;
+        }
+      }
+      setActive(topmost);
+    };
+
+    let clickScrollLock = false;
+    let lockTimeout: number | null = null;
+
+    const lockObserver = () => {
+      clickScrollLock = true;
+      if (lockTimeout) clearTimeout(lockTimeout);
+      lockTimeout = window.setTimeout(() => {
+        clickScrollLock = false;
+      }, 2000);
+    };
+
+    const unlockObserver = () => {
+      if (clickScrollLock) {
+        clickScrollLock = false;
+        if (lockTimeout) clearTimeout(lockTimeout);
+      }
+    };
+
+    ['wheel', 'touchstart', 'touchmove'].forEach((evt) => {
+      window.addEventListener(evt, unlockObserver, { passive: true });
+    });
+    window.addEventListener('keydown', (e: KeyboardEvent) => {
+      const scrollKeys = ['ArrowUp', 'ArrowDown', 'PageUp', 'PageDown', 'Home', 'End', ' '];
+      if (scrollKeys.includes(e.key)) unlockObserver();
+    });
+
+    const observer = new IntersectionObserver(
+      (entries) => {
+        for (const entry of entries) {
+          if (entry.isIntersecting) {
+            visibleSections.add(entry.target.id);
+          } else {
+            visibleSections.delete(entry.target.id);
+          }
+        }
+        if (!clickScrollLock) updateActive();
+      },
+      {
+        rootMargin: '-25% 0px -70% 0px',
+        threshold: 0,
+      },
+    );
+
+    targets.forEach((t) => observer.observe(t));
+
+    links.forEach((link) => {
+      link.addEventListener('click', (e: MouseEvent) => {
+        const id = link.dataset.toc;
+        if (!id) return;
+        const target = document.getElementById(id);
+        if (!target) return;
+
+        e.preventDefault();
+
+        history.pushState(null, '', `#${id}`);
+
+        target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+
+        setActive(id);
+
+        lockObserver();
+      });
+    });
+
+    setActive('hero');
+  };
+
+  document.addEventListener('astro:page-load', setupScrollSpy);
+  setupScrollSpy();
+</script>

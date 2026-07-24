@@ -1,0 +1,92 @@
+---
+import type { Project } from '../../../data/portfolio';
+import { flattenTechStack } from '../../../data/portfolio';
+
+interface Props {
+  project: Project;
+}
+
+const { project } = Astro.props;
+const tech = flattenTechStack(project.techStack);
+
+const slug = project.name
+  .toLowerCase()
+  .replace(/[^a-z0-9]+/g, '-')
+  .replace(/^-|-$/g, '');
+---
+
+<details
+  id={slug}
+  class="group open:pt-5 open:pb-5 pt-3"
+>
+  <summary class="flex items-baseline justify-between gap-4 cursor-pointer list-none select-none py-2 hover:bg-ink-900/50 -mx-2 px-2 rounded-sm transition-colors">
+    <div class="flex-1 min-w-0">
+      <div class="flex items-baseline justify-between gap-4">
+        <h4 class="text-base font-semibold text-paper group-hover:text-accent transition-colors">
+          {project.name}
+        </h4>
+        <span class="font-mono text-xs text-paper-dim shrink-0">{project.role}</span>
+      </div>
+      <p class="mt-1 text-sm leading-relaxed text-paper-muted line-clamp-1 group-open:line-clamp-none">
+        {project.description}
+      </p>
+    </div>
+
+    <span
+      class="font-mono text-paper-dim text-xs shrink-0 transition-transform duration-150 group-open:rotate-90"
+      aria-hidden="true"
+    >›</span>
+  </summary>
+
+  <div class="mt-3 space-y-4">
+    {project.keypoints && project.keypoints.length > 0 && (
+      <ul class="flex flex-wrap gap-1.5">
+        {project.keypoints.map((kp) => (
+          <li class="font-mono text-[11px] text-paper-muted border border-[rgba(239,68,68,0.4)] rounded px-2 py-0.5">
+            {kp}
+          </li>
+        ))}
+      </ul>
+    )}
+
+    {tech.length > 0 && (
+      <div>
+        <h5 class="font-mono text-[10px] uppercase tracking-widest text-paper-dim mb-2">Stack</h5>
+        <ul class="flex flex-wrap gap-x-3 gap-y-1">
+          {tech.map((t) => (
+            <li class="font-mono text-[11px] text-paper-muted">{t}</li>
+          ))}
+        </ul>
+      </div>
+    )}
+
+    {project.subApps && project.subApps.length > 0 && (
+      <div>
+        <h5 class="font-mono text-[10px] uppercase tracking-widest text-paper-dim mb-2">Apps</h5>
+        <ul class="space-y-1.5">
+          {project.subApps.map((sub) => (
+            <li class="text-sm text-paper-muted">
+              <span class="font-mono text-xs text-paper-dim mr-2">{sub.type}</span>
+              <span class="text-paper">{sub.name}</span>
+              <span class="text-paper-muted"> — {sub.description.toLowerCase()}</span>
+            </li>
+          ))}
+        </ul>
+      </div>
+    )}
+
+    {project.achievements.length > 0 && (
+      <div>
+        <h5 class="font-mono text-[10px] uppercase tracking-widest text-paper-dim mb-2">Highlights</h5>
+        <ul class="space-y-1.5">
+          {project.achievements.map((a) => (
+            <li class="flex gap-2 text-sm leading-relaxed text-paper-muted">
+              <span class="text-accent shrink-0 mt-1">·</span>
+              <span>{a}</span>
+            </li>
+          ))}
+        </ul>
+      </div>
+    )}
+  </div>
+</details>

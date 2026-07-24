@@ -1,0 +1,933 @@
+{
+  "$schema": "Portfolio portfolio data, single source of truth for the web portfolio of Rezza Maulana Wahid",
+  "identity": {
+    "fullName": "Rezza Maulana Wahid",
+    "professionalTitle": "Software Developer",
+    "tagline": "SOFTWARE DEVELOPER"
+  },
+  "contact": {
+    "phone": "+62 851 5539 0012",
+    "email": "rezzawahid3@gmail.com",
+    "location": "Mojokerto, East Java, Indonesia",
+    "linkedin": "test123",
+    "github": "https://github.com/rmwahid",
+    "website": "https://rmwahid-porto.itsmydev.com"
+  },
+  "objective": "Software Developer with 6+ years of experience building web, mobile, desktop and embedded systems. I write clean code, design efficient APIs, and ship products end-to-end from wireframe to deployment.",
+  "personalDetails": {
+    "name": "Rezza Maulana Wahid",
+    "dateOfBirth": "1997-07-13",
+    "nationality": "Indonesia",
+    "phone": "+62 851 5539 0012",
+    "email": "rezzawahid3@gmail.com",
+    "location": "Mojokerto, East Java, Indonesia"
+  },
+  "languages": [
+    {
+      "name": "Indonesia",
+      "proficiency": "Native"
+    },
+    {
+      "name": "English",
+      "proficiency": "Intermediate"
+    }
+  ],
+  "education": [
+    {
+      "year": 2018,
+      "institution": "Institut Teknologi Sepuluh Nopember (ITS)",
+      "degree": "Diploma of Instrumentation Engineering",
+      "gpa": 3.23,
+      "toefl": 453
+    }
+  ],
+  "skills": {
+    "technical": [
+      {
+        "category": "Runtime",
+        "items": [
+          "Node.js",
+          "Bun"
+        ]
+      },
+      {
+        "category": "Frontend Framework",
+        "items": [
+          "Vue",
+          "React",
+          "Angular",
+          "Svelte",
+          "SvelteKit"
+        ]
+      },
+      {
+        "category": "Backend Framework",
+        "items": [
+          "ASP.NET",
+          ".NET Core",
+          "Express.js",
+          "Meteor.js",
+          "Hono",
+          "ElysiaJS"
+        ]
+      },
+      {
+        "category": "Mobile Development",
+        "items": [
+          "React Native",
+          "Flutter"
+        ]
+      },
+      {
+        "category": "UI Library",
+        "items": [
+          "Tailwind",
+          "shadcn/ui",
+          "DaisyUI",
+          "Chakra UI",
+          "Bulma",
+          "Buefy",
+          "Vuexy",
+          "UI Kitten"
+        ]
+      },
+      {
+        "category": "Database",
+        "items": [
+          "PostgreSQL",
+          "MySQL",
+          "SQLite",
+          "Mongo",
+          "Firebase",
+          "Supabase",
+          "Redis"
+        ]
+      },
+      {
+        "category": "ORM & Data Access",
+        "items": [
+          "Drizzle ORM",
+          "Sequelize",
+          "Entity Framework",
+          "Dapper"
+        ]
+      },
+      {
+        "category": "Authentication",
+        "items": [
+          "Auth0",
+          "Lucia",
+          "Clerk",
+          "Firebase Auth",
+          "Better Auth"
+        ]
+      },
+      {
+        "category": "Payment Gateway",
+        "items": [
+          "Xendit",
+          "Stripe",
+          "Midtrans"
+        ]
+      },
+      {
+        "category": "Email Service",
+        "items": [
+          "Resend"
+        ]
+      },
+      {
+        "category": "Cloudflare Ecosystem",
+        "items": [
+          "Cloudflare Pages",
+          "Workers",
+          "R2",
+          "Turnstile",
+          "Zero Trust"
+        ]
+      },
+      {
+        "category": "Deployment & Hosting",
+        "items": [
+          "Azure DevOps",
+          "Hetzner",
+          "Vercel",
+          "Netlify",
+          "Railway",
+          "Render",
+          "Fly.io",
+          "Cloudflare Pages",
+          "DigitalOcean",
+          "AWS",
+          "Heroku"
+        ]
+      },
+      {
+        "category": "Container",
+        "items": [
+          "Podman"
+        ]
+      },
+      {
+        "category": "Monitoring & Logging",
+        "items": [
+          "Sentry"
+        ]
+      },
+      {
+        "category": "State Management",
+        "items": [
+          "Redux Toolkit",
+          "Zustand",
+          "Pinia"
+        ]
+      },
+      {
+        "category": "API Documentation & Testing",
+        "items": [
+          "Swagger",
+          "Bruno",
+          "Scalar",
+          "Postman"
+        ]
+      },
+      {
+        "category": "3rd Party API",
+        "items": [
+          "RajaOngkir",
+          "Manatal",
+          "Google Maps"
+        ]
+      }
+    ],
+    "professionalResponsibilities": [
+      "Lead end-to-end software delivery: from research and wireframing through implementation, testing, deployment, and maintenance",
+      "Design system architecture and select tech stacks based on project requirements, cost, scalability, and long-term maintainability",
+      "Advise on infrastructure, deployment strategy, and cost optimization across cloud and self-hosted environments",
+      "Write clean, well-structured code and establish conventions and patterns the team can follow",
+      "Review code from junior developers with constructive, actionable feedback to raise overall code quality",
+      "Run knowledge-sharing sessions to upskill the team on new tools, patterns, and best practices",
+      "Mentor junior developers, track their progress, and check in regularly on blockers, workload, and well-being",
+      "Monitor ongoing work across the team to surface issues early and keep delivery on schedule",
+      "Identify improvement opportunities and plan them into the next development cycle",
+      "Present features, technical concepts, or proposed solutions to stakeholders when needed"
+    ]
+  },
+  "experiences": [
+    {
+      "company": "PT. KST (Kreatifitas Sinergisme Teknoindo)",
+      "role": "Software Developer",
+      "location": "Jakarta, Surabaya",
+      "periodStart": "2020-03",
+      "periodEnd": "2026-06",
+      "current": false,
+      "type": "Full-time",
+      "confidential": true,
+      "projects": [
+        {
+          "name": "Major Coffee Chain Multi-App Platform",
+          "internalName": "Bajawa",
+          "role": "Fullstack Developer",
+          "techStack": {
+            "web": [
+              "Svelte"
+            ],
+            "mobile": [
+              "Flutter"
+            ],
+            "backend": [
+              "MeteorJS"
+            ],
+            "database": [
+              "Mongo",
+              "Redis"
+            ],
+            "paymentGateway": [
+              "Midtrans"
+            ]
+          },
+          "description": "One of the biggest multi-app platforms built for a major Jakarta-based coffee chain. The platform spans five apps covering the full customer-to-kitchen flow, including on-site cashier operations where each store manages multiple POS stations.",
+          "achievements": [
+            "Took over leadership of one of the busiest projects in the company, replacing the previous lead while keeping delivery on track",
+            "Owned all four apps in the platform: customer mobile app, kitchen order display, store manager panel, and admin web panel",
+            "Took on Flutter for the first time on a high-traffic, mission-critical product with millions of users and heavy transaction volume",
+            "Maintained high responsiveness for production issues, given the scale and always-on nature of the product",
+            "Kept four apps in real-time sync across customer, kitchen, store, and admin sides",
+            "Built and shipped mobile artifacts for Android and iOS, handing them off to the DevOps team for store deployment",
+            "Mentored junior developers through code review and guided them through the multi-app architecture"
+          ],
+          "highlight": true,
+          "subApps": [
+            {
+              "name": "Customer App",
+              "internalName": "Customer mobile app",
+              "type": "Mobile",
+              "description": "Customer-facing app for browsing the menu, ordering, and payment"
+            },
+            {
+              "name": "POS / Cashier App",
+              "internalName": "POS App",
+              "type": "Web",
+              "description": "On-site cashier stations for in-store ordering and payment; each store manager oversees multiple POS instances"
+            },
+            {
+              "name": "Kitchen Display",
+              "internalName": "Kitchen web app",
+              "type": "Web",
+              "description": "Real-time order display for the kitchen to pick up and track incoming orders"
+            },
+            {
+              "name": "Store Manager Panel",
+              "internalName": "Store manager web app",
+              "type": "Web",
+              "description": "Operations panel for store managers to oversee staff, POS stations, and daily store activity"
+            },
+            {
+              "name": "Admin Panel",
+              "internalName": "Admin web app",
+              "type": "Web",
+              "description": "Central back-office panel for overall management across all stores"
+            }
+          ],
+          "keypoints": [
+            "Millions of users",
+            "5-app ecosystem",
+            "Took over leadership",
+            "Real-time sync"
+          ]
+        },
+        {
+          "name": "Modular Manufacturing Management System",
+          "internalName": "Proser (Harum Sari + Kapal Layar variants)",
+          "role": "Fullstack Developer",
+          "techStack": {
+            "frontend": [
+              "VueJS",
+              "Bulma",
+              "Buefy"
+            ],
+            "backend": [
+              ".NET Core"
+            ],
+            "database": [
+              "MySQL"
+            ],
+            "deployment": [
+              "Cloud (SaaS)",
+              "Self-hosted (on-premise)"
+            ]
+          },
+          "description": "Modular manufacturing management system built around detachable, customizable modules that can be assembled to match each factory's specific production flow. Delivered in multiple variants: a lite version covering selected workflows for a single factory, and an extended version with multi-warehouse support, simplified item processing, logging, file export, and supporting file upload. Also shipped as an on-premise self-hosted variant with hardening to protect locked modules.",
+          "achievements": [
+            "Designed a modular architecture where detachable modules can be assembled to match each factory's specific production flow, allowing config-driven customization per client without rebuilding the core",
+            "Maintained a single codebase powering multiple factory deployments across lite (single-site) and extended (multi-warehouse) variants",
+            "Built a self-hosted on-premise variant with obfuscation and hardening to deter clients from unlocking restricted modules",
+            "Designed a backdate feature with automatic stock recalculation, so historical edits instantly cascade to current stock and reports without data corruption",
+            "Built an AI assistant layer from scratch that surfaces cost optimization insights and client payment behavior patterns, positioned as a foundation for future predictive features",
+            "Led a small team and mentored junior developers through code review and pair programming while owning database/API design end-to-end"
+          ],
+          "highlight": true,
+          "keypoints": [
+            "Config-driven modules",
+            "Module hardening",
+            "Backdate-aware stock",
+            "AI insights layer"
+          ]
+        },
+        {
+          "name": "Coffee Supply Chain Platform",
+          "internalName": "Kopi Oren",
+          "role": "Fullstack Developer",
+          "techStack": {
+            "web": [
+              "VueJS",
+              "Bulma",
+              "Buefy"
+            ],
+            "mobile": [
+              "React Native",
+              "UI Kitten"
+            ],
+            "backend": [
+              ".NET"
+            ],
+            "database": [
+              "MySQL"
+            ],
+            "paymentGateway": [
+              "Xendit"
+            ],
+            "thirdParty": [
+              "RajaOngkir"
+            ]
+          },
+          "description": "Multi-app ecosystem connecting coffee farmers with end customers, covering marketplace, farmer-side selling, driver-side delivery, and an admin web panel.",
+          "subApps": [
+            {
+              "name": "Marketplace App",
+              "internalName": "Kopioren Marketplace",
+              "type": "Mobile",
+              "description": "Consumer app for buying coffee products directly, without intermediaries"
+            },
+            {
+              "name": "Farmer App",
+              "internalName": "Kopioren Lokalhero",
+              "type": "Mobile",
+              "description": "App for coffee farmers to list and sell their raw beans"
+            },
+            {
+              "name": "Driver App",
+              "internalName": "Kopiren Driver",
+              "type": "Mobile",
+              "description": "Delivery app for transporting beans to the purchasing warehouse"
+            },
+            {
+              "name": "Admin Web Panel",
+              "internalName": "Kopioren Web Admin",
+              "type": "Web",
+              "description": "Back-office panel for monitoring items and transactions across warehouses"
+            }
+          ],
+          "achievements": [
+            "Designed and built a 4-app ecosystem connecting coffee farmers to end customers, spanning marketplace, farmer app, driver app, and admin panel",
+            "Owned cross-app database design to keep data consistent across all four apps with realtime synchronization",
+            "Built offline-first capability for the Farmer App so farmers in low-connectivity areas can continue listing beans and managing inventory, syncing automatically once back online",
+            "Implemented end-to-end cashless flow via Xendit and shipping calculation via RajaOngkir on the consumer Marketplace App",
+            "Enabled automated notifications and task routing between farmers and drivers to coordinate bean pickup and delivery without manual coordination",
+            "Mentored junior developers through code review and walkthroughs on cross-app architecture and acceptance criteria"
+          ],
+          "highlight": true,
+          "keypoints": [
+            "4-app ecosystem",
+            "Offline-first farmer app",
+            "Cashless via Xendit",
+            "Direct-to-consumer"
+          ]
+        },
+        {
+          "name": "Container & Vessel Logistics Web Platform",
+          "internalName": "Pralumex TSS",
+          "role": "Fullstack Developer",
+          "techStack": {
+            "frontend": [
+              "Svelte"
+            ],
+            "backend": [
+              "Bun",
+              "Hono"
+            ],
+            "auth": [
+              "Auth0 (custom RBAC)"
+            ],
+            "network": [
+              "Cloudflare Zero Trust"
+            ]
+          },
+          "description": "Logistics application used to manage shipping containers and vessel operations. Converted an existing desktop application into a modern web application for a US-based client.",
+          "achievements": [
+            "Led a small team to modernize a legacy desktop application into a web platform for container and vessel logistics, on a tight budget and timeline",
+            "Reverse-engineered an undocumented desktop application to recover business rules and operational workflows before rebuilding on the web stack",
+            "Migrated legacy local data (file-based and local DB) into a centralized web database, enabling multi-user collaboration and real-time container/vessel status visibility",
+            "Selected the stack with cost and velocity as primary constraints: Svelte + Bun + Hono, Auth0 for custom RBAC, and Cloudflare Zero Trust for secure access",
+            "Designed a custom role-based access control model on top of Auth0 to match the client's operational hierarchy",
+            "Eliminated per-client install and update cycles by moving to a pure web architecture accessible from any device"
+          ],
+          "highlight": true,
+          "keypoints": [
+            "Legacy desktop app (2000s)",
+            "Tight-budget stack pick",
+            "Custom RBAC on Auth0",
+            "Cloudflare Zero Trust"
+          ]
+        },
+        {
+          "name": "AI-Powered Internal Recruitment Platform",
+          "internalName": "HR App Internal",
+          "role": "Fullstack Developer",
+          "techStack": {
+            "frontend": [
+              "Svelte",
+              "Tailwind"
+            ],
+            "backend": [
+              "Bun",
+              "Hono"
+            ],
+            "database": [
+              "MySQL"
+            ],
+            "orm": [
+              "Drizzle ORM"
+            ],
+            "auth": [
+              "Lucia"
+            ],
+            "secrets": [
+              "Azure Key Vault"
+            ],
+            "ai": [
+              "OpenAI (configurable)"
+            ]
+          },
+          "description": "Internal recruitment platform where management can post jobs, generate apply links on a custom domain, and have applicants automatically screened. Features a pluggable AI scoring engine that evaluates candidate-job fit against job requirements; the AI provider (e.g. OpenAI) and model are configurable through the app's config, so the platform only consumes whichever AI API is supplied. Also supports realtime notifications and interview scheduling.",
+          "achievements": [
+            "Led a small team to build an internal recruitment platform from the ground up, covering job posting, application intake, and interview scheduling",
+            "Designed a pluggable AI scoring engine where the provider (e.g. OpenAI) and model are configurable through app config, avoiding vendor lock-in and allowing cost-efficient model swaps",
+            "Designed the application's security model, including centralized secrets management and API key rotation, so third-party credentials can be cycled without redeploying the app",
+            "Built realtime notifications for the HR team so new applications and status changes surface instantly, cutting down response time to candidates",
+            "Implemented per-job custom domain generation so each job posting gets its own branded apply link"
+          ],
+          "highlight": true,
+          "keypoints": [
+            "Pluggable AI engine",
+            "Azure Key Vault + rotation",
+            "Realtime notifications",
+            "Per-job custom domain"
+          ]
+        },
+        {
+          "name": "Print Pricing & Quotation Engine",
+          "internalName": "Kailmas",
+          "role": "Developer",
+          "techStack": {
+            "frontend": [
+              "VueJS",
+              "Vuexy"
+            ],
+            "backend": [
+              ".NET"
+            ],
+            "database": [
+              "MySQL"
+            ]
+          },
+          "description": "Web app for printing services with a sophisticated pricing engine that calculates quotes using custom formulas per paper type, material, size, and service.",
+          "achievements": [
+            "Designed a configurable pricing formula engine that handles multi-variable calculations across paper type, material, size, and service, instead of hardcoding each price",
+            "Implemented conditional pricing rules (discounts, minimum order quantities, finishing options) on top of the base engine",
+            "Built a customizable formula template system so the client could define and adjust their own pricing rules without developer intervention",
+            "Implemented the full quote lifecycle: quotes can be saved, revised, and converted into invoices",
+            "Reduced human error in quoting and shortened quote turnaround time for the sales team, while staying flexible enough for custom orders"
+          ],
+          "keypoints": [
+            "Configurable formula engine",
+            "Custom pricing templates",
+            "Lead + code review"
+          ]
+        },
+        {
+          "name": "Australia-Based Preorder Food Delivery Platform",
+          "internalName": "Pujasera",
+          "role": "Fullstack Developer",
+          "techStack": {
+            "frontend": [
+              "React Native",
+              "UI Kitten"
+            ],
+            "backend": [
+              "ExpressJS",
+              "Firebase Firestore"
+            ],
+            "paymentGateway": [
+              "Stripe"
+            ],
+            "thirdParty": [
+              "Google Maps"
+            ]
+          },
+          "description": "Preorder-based food delivery platform built for the Australian market, with two apps (merchant and customer side). Orders are scheduled and delivered within a defined time window.",
+          "achievements": [
+            "Built two separate mobile apps (merchant and customer side) for an Australia-based preorder food delivery platform",
+            "Trusted to research and lead the integration of Google Maps and Stripe for the team, implementing them end-to-end on the project",
+            "Designed Firebase Functions to run serverless business logic and automated notifications across order stages (preorder, scheduled pickup, ready)",
+            "Enabled real-time data sync between the merchant and customer apps through Firestore, keeping order status consistent across both sides",
+            "Supported flexible delivery workflows: each restaurant could select its own driver, with both on-demand pickup and scheduled delivery options"
+          ],
+          "keypoints": [
+            "Australian market",
+            "Led Maps + Stripe",
+            "Firebase automation",
+            "Flexible delivery flow"
+          ]
+        },
+        {
+          "name": "Web Performance Audit Tool",
+          "internalName": "Web Performance Detector",
+          "role": "Fullstack Developer",
+          "techStack": {
+            "frontend": [
+              "React",
+              "Tailwind"
+            ],
+            "backend": [
+              ".NET"
+            ],
+            "thirdParty": [
+              "Selenium Driver",
+              "Google Speed Insight"
+            ]
+          },
+          "description": "Tool that aggregates web performance data from third-party auditors and presents the results in a simplified, easy-to-read report.",
+          "achievements": [
+            "Built the entire tool solo as a fullstack developer, owning the React + Tailwind frontend and the .NET v7 API",
+            "Integrated multiple performance auditors (Selenium Driver and Google PageSpeed Insights) and aggregated their results into a single, unified view",
+            "Designed a simplified, non-tech-friendly report format so business users could understand web performance without reading raw metrics"
+          ],
+          "keypoints": [
+            "Solo fullstack build",
+            "Multi-source aggregation",
+            "Non-tech readable"
+          ]
+        },
+        {
+          "name": "Recruitment & HR Services Site",
+          "internalName": "Cultivar Asia",
+          "role": "Developer",
+          "techStack": {
+            "cms": [
+              "WordPress"
+            ],
+            "backend": [
+              ".NET"
+            ],
+            "thirdParty": [
+              "Manatal API"
+            ]
+          },
+          "description": "Website for a talent solutions company specializing in professional recruitment, executive search, and HR services, integrated with a third-party recruitment API.",
+          "achievements": [
+            "Built and deployed a .NET v7 API layer to integrate the site with the Manatal recruitment platform, syncing job listings in real time",
+            "Structured the WordPress side with custom post types so job listings pulled from Manatal could be displayed and managed consistently",
+            "Delivered an SEO-friendly, fast-to-market site that let the client self-serve content updates while keeping job data always in sync"
+          ],
+          "keypoints": [
+            "Manatal API integration",
+            "Real-time job sync",
+            "SEO-friendly"
+          ]
+        },
+        {
+          "name": "Noodle Review & Directory Site",
+          "internalName": "Bakmipedia",
+          "role": "Developer",
+          "techStack": {
+            "cms": [
+              "WordPress"
+            ]
+          },
+          "description": "Community website for noodle enthusiasts to discover venues, write reviews, and exchange recommendations.",
+          "achievements": [
+            "Built the venue directory and review system using custom post types and taxonomies to model noodle venues, categories, and user reviews",
+            "Implemented the approved UI design into a responsive WordPress theme, keeping the structure SEO-friendly so venue pages could rank in search results",
+            "Delivered a CMS-driven site so the client could add and update content independently without developer involvement"
+          ],
+          "keypoints": [
+            "Custom post types",
+            "SEO-friendly",
+            "Client self-service"
+          ]
+        },
+        {
+          "name": "Sushi Brand Portfolio Site",
+          "internalName": "Shushimoo",
+          "role": "Developer",
+          "techStack": {
+            "cms": [
+              "WordPress"
+            ]
+          },
+          "description": "WordPress site showcasing a sushi brand's product portfolio.",
+          "achievements": [
+            "Implemented the approved UI design into a custom WordPress layout that showcased the brand's product portfolio",
+            "Structured content with custom post types so the client could manage their product catalog independently",
+            "Delivered an SEO-friendly, fast-to-market site that let the client self-serve all content updates"
+          ],
+          "keypoints": [
+            "Custom WP layout",
+            "Client-managed catalog"
+          ]
+        },
+        {
+          "name": "Beauty Product Portfolio Site",
+          "internalName": "Forever Skin",
+          "role": "Developer",
+          "techStack": {
+            "cms": [
+              "WordPress"
+            ]
+          },
+          "description": "WordPress site showcasing a skincare brand's product portfolio.",
+          "achievements": [
+            "Implemented the approved UI design into a custom WordPress layout that showcased the skincare brand's product portfolio",
+            "Structured content with custom post types so the client could manage their product catalog independently",
+            "Delivered an SEO-friendly, fast-to-market site that let the client self-serve all content updates"
+          ],
+          "keypoints": [
+            "Custom WP layout",
+            "Client-managed catalog"
+          ]
+        },
+        {
+          "name": "Warehouse Monitoring System",
+          "internalName": "TOKO V2",
+          "role": "Frontend Developer",
+          "techStack": {
+            "frontend": [
+              "VueJS",
+              "Bulma",
+              "Buefy"
+            ]
+          },
+          "description": "Warehouse management dashboard to monitor items and transaction activity across multiple owned warehouses.",
+          "achievements": [
+            "Revamped the warehouse monitoring system UI end-to-end, replacing the legacy codebase with a clean, maintainable component-based architecture",
+            "Built a library of reusable components, shared services, and helpers to centralize repetitive logic and speed up new feature development",
+            "Kept the codebase clean and maintainable while delivering an improved UX for warehouse users"
+          ],
+          "keypoints": [
+            "Full UI revamp",
+            "Reusable component library"
+          ]
+        },
+        {
+          "name": "Legal Case Management System",
+          "internalName": "CHP Law",
+          "role": "Developer",
+          "techStack": {
+            "frontend": [
+              "VueJS",
+              "Vuexy"
+            ],
+            "backend": [
+              ".NET"
+            ],
+            "database": [
+              "MySQL"
+            ],
+            "orm": [
+              "Entity Framework"
+            ]
+          },
+          "description": "Case management system for a law firm to record and organize the cases they handle.",
+          "achievements": [
+            "Collaborated with the team to maintain and evolve the case management system",
+            "Reviewed junior developers' code to keep quality consistent across the codebase",
+            "Deployed UI and API updates to production",
+            "Delivered under tight time and budget constraints, carefully weighing every component and dependency to stay on target"
+          ],
+          "keypoints": [
+            "Case management system",
+            "Lead + code review + CD"
+          ]
+        }
+      ]
+    },
+    {
+      "company": "PT. Vox Teneo Indonesia",
+      "role": "Software Developer",
+      "location": "Bandung, Surabaya",
+      "periodStart": "2018-10",
+      "periodEnd": "2020-01",
+      "current": false,
+      "type": "Full-time",
+      "confidential": true,
+      "projects": [
+        {
+          "name": "Malaysian Government Waste Tracking System",
+          "internalName": "eSWIS (E-Scheduled Waste Information System)",
+          "role": "Fullstack Developer",
+          "techStack": {
+            "frontend": [
+              "AngularJS 5",
+              "PRIMENG"
+            ],
+            "backend": [
+              ".NET Core",
+              "Entity Framework 6",
+              "Dapper"
+            ],
+            "database": [
+              "MSSQL"
+            ],
+            "docs": [
+              "Swagger"
+            ]
+          },
+          "description": "National-scale waste management system commissioned by the Malaysian government to track and monitor all waste transactions entering and leaving the country, both domestic and cross-border.",
+          "achievements": [
+            "Contributed as a junior fullstack developer in a large cross-functional team on a national-scale government system",
+            "Worked on the waste transaction tracking flow, covering both domestic and cross-border movements with compliance and audit trail requirements",
+            "Built reporting dashboards used by the Malaysian government to monitor waste flows",
+            "Authored and maintained long, numerous SQL stored procedures to power the system's reporting and transactional workloads",
+            "Implemented the data access layer using a mix of Entity Framework 6 and Dapper, and documented APIs with Swagger"
+          ],
+          "keypoints": [
+            "National-scale, gov client",
+            "Cross-border tracking",
+            "Complex stored procedures"
+          ]
+        },
+        {
+          "name": "Tobacco Excise Management System",
+          "internalName": "EMS (Excise Management System)",
+          "role": "Fullstack Developer",
+          "techStack": {
+            "frontend": [
+              "Razor MVC"
+            ],
+            "backend": [
+              "ASP.NET"
+            ],
+            "database": [
+              "MSSQL"
+            ],
+            "tools": [
+              "SSIS"
+            ]
+          },
+          "description": "Excise management system for one of the largest tobacco companies, tracking imported items from overseas procurement through arrival at local warehouses for excise payment. Part of a larger suite that included related sub-systems.",
+          "achievements": [
+            "Worked as a junior fullstack developer in a small team on an enterprise excise management system for one of the largest tobacco companies",
+            "Built the import-to-warehouse tracking flow that followed imported items from overseas procurement through arrival at local warehouses for excise payment",
+            "Integrated with related sub-systems (OFSM, CRS, DFIS) as part of a larger enterprise suite",
+            "Implemented SSIS-based scheduling for batch processes and contributed to the excise calculation logic under strict regulatory compliance",
+            "Participated in face-to-face client presentations despite being a junior, working directly with the client on requirements and demos"
+          ],
+          "keypoints": [
+            "Largest tobacco company",
+            "Import-to-warehouse flow",
+            "Multi-subsystem integration",
+            "SSIS batch scheduling"
+          ]
+        }
+      ]
+    },
+    {
+      "company": "CV. Versatile Sylicon Systems and Technologies",
+      "role": "Embedded Developer",
+      "location": "Bandung",
+      "periodStart": "2017-12",
+      "periodEnd": "2018-01",
+      "current": false,
+      "type": "Internship",
+      "confidential": false,
+      "projects": [
+        {
+          "name": "BLE Cryptographic Embedded Prototype",
+          "internalName": "SHA-256 Algorithm with STM32F103 Bluepill and Bluetooth Low Energy",
+          "role": "Embedded Developer",
+          "techStack": {
+            "microcontroller": [
+              "STM32F103C8T6"
+            ],
+            "bluetooth": [
+              "BLE AT09"
+            ],
+            "programming": [
+              "Mbed"
+            ]
+          },
+          "description": "Embedded prototype encrypting 128-byte payloads with SHA-256 and transmitting them to phones and other BLE modules, as part of research into C2C communication methods.",
+          "achievements": [
+            "Implemented the SHA-256 algorithm on a resource-constrained STM32 microcontroller to encrypt 128-byte payloads",
+            "Set up BLE AT09 modules and handled Bluetooth communication debugging between the microcontroller and external devices such as phones",
+            "Validated the prototype on real hardware, completing an end-to-end encrypt-and-transmit flow as part of C2C communication research",
+            "Gained first hands-on exposure to embedded and IoT development, including hardware programming with Mbed"
+          ],
+          "keypoints": [
+            "SHA-256 on STM32",
+            "BLE AT09 comms",
+            "C2C research"
+          ]
+        }
+      ]
+    },
+    {
+      "company": "RnD Lentera Bumi Nusantara",
+      "role": "Application Developer",
+      "location": "Tasikmalaya",
+      "periodStart": "2016-12",
+      "periodEnd": "2017-01",
+      "current": false,
+      "type": "Internship",
+      "confidential": false,
+      "projects": [
+        {
+          "name": "Excel-Driven 3D Generator Designer",
+          "internalName": "3D Generator Design Automation",
+          "role": "Application Developer",
+          "techStack": {
+            "programming": [
+              "VBA Excel"
+            ],
+            "design": [
+              "Magnet 3D"
+            ]
+          },
+          "description": "Automation tool that generates 3D generator designs from user input entered in Excel, then produces the analytic results in separate sheets.",
+          "achievements": [
+            "Built a VBA-driven automation tool that generated 3D generator designs from user input entered in Excel, removing what was previously a manual process",
+            "Integrated Excel with Magnet 3D to drive the 3D modeling and analytic result generation, working through the integration and domain knowledge curve",
+            "Designed the analytic output flow so results were generated into separate sheets, giving engineers a clean, structured view of each design run",
+            "Gained first exposure to automation, scripting, and cross-tool integration in an engineering domain"
+          ],
+          "keypoints": [
+            "VBA automation",
+            "Excel ↔ Magnet 3D",
+            "Auto-generated analytics"
+          ]
+        }
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "order": 1,
+      "periodStart": "2016-12",
+      "periodEnd": "2017-01",
+      "company": "RnD Lentera Bumi Nusantara",
+      "role": "Application Developer",
+      "type": "Internship"
+    },
+    {
+      "order": 2,
+      "periodStart": "2017-12",
+      "periodEnd": "2018-01",
+      "company": "CV. Versatile Sylicon Systems and Technologies",
+      "role": "Embedded Developer",
+      "type": "Internship"
+    },
+    {
+      "order": 3,
+      "periodStart": "2018-10",
+      "periodEnd": "2020-01",
+      "company": "PT. Vox Teneo Indonesia",
+      "role": "Software Developer",
+      "type": "Full-time"
+    },
+    {
+      "order": 4,
+      "periodStart": "2020-03",
+      "periodEnd": "2026-06",
+      "company": "PT. KST (Kreatifitas Sinergisme Teknoindo)",
+      "role": "Software Developer",
+      "type": "Full-time"
+    }
+  ],
+  "metadata": {
+    "sourceFile": "reference/RESUME - Latest/202507/FINAL_20250702.pdf",
+    "sourcePages": 9,
+    "extractedOn": "2026-07-21",
+    "lastUpdated": "2026-07-25",
+    "otherReferenceFilesConsulted": [
+      "reference/RESUME - Latest/202507/Resume_01.pdf to Resume_08.pdf (single-page splits, identical content)",
+      "reference/RESUME - Latest/202507/Resume_01.docx, Resume_02.docx (checked for hyperlinks, none found in original)"
+    ],
+    "notes": [
+      "Original resume did not include LinkedIn / GitHub / Website. Those fields were added later (LinkedIn is a placeholder for testing).",
+      "Resume 2023 (parent 'RESUME - Latest/' folder) is superseded by the '202507' folder. Information here is taken from the latest 2025 version.",
+      "Project names are public codenames (Sector + Function style); real client-facing names are kept under internalName for confidential reference. The confidential flag at the experience level signals NDA-bound client work.",
+      "The achievements arrays are placeholders pending an interview pass with the candidate."
+    ]
+  }
+}

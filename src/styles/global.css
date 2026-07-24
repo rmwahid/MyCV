@@ -1,0 +1,102 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ============================================================
+   THEME TOKENS (CSS Variables)
+   Each theme lives in its own folder (src/themes/<name>/).
+   Token values are swapped via [data-theme] attribute on <html>.
+   Components consume tokens via Tailwind classes (bg-ink-950, etc)
+   which are mapped to these variables in tailwind.config.mjs.
+   ============================================================ */
+
+/* ---------- Theme 1: Minimal (default) ---------- */
+:root,
+[data-theme='theme1'] {
+  --c-ink-950: #0a0a0a;      /* background (almost black) */
+  --c-ink-900: #111111;      /* card hover */
+  --c-ink-800: #1f1f1f;      /* borders */
+  --c-ink-700: #2a2a2a;      /* scrollbar hover */
+
+  --c-paper: #ededed;        /* primary text */
+  --c-paper-muted: #a1a1aa;  /* secondary text */
+  --c-paper-dim: #71717a;    /* tertiary text / headings */
+
+  --c-accent: #ef4444;       /* red */
+
+  --max-content: 640px;      /* single column */
+}
+
+/* ---------- Theme 2: (placeholder — TBD when developed) ---------- */
+[data-theme='theme2'] {
+  /* Reuse theme1 tokens for now; will diverge when theme2 is built */
+  --c-ink-950: #0a0a0a;
+  --c-ink-900: #111111;
+  --c-ink-800: #1f1f1f;
+  --c-ink-700: #2a2a2a;
+
+  --c-paper: #ededed;
+  --c-paper-muted: #a1a1aa;
+  --c-paper-dim: #71717a;
+
+  --c-accent: #ef4444;
+
+  --max-content: 640px;
+}
+
+/* ============================================================
+   THEME VISIBILITY (show/hide theme-specific elements)
+   Each theme's content is wrapped with .theme1-only or .theme2-only.
+   The non-active theme's content is hidden via CSS.
+   ============================================================ */
+
+[data-theme='theme1'] .theme2-only { display: none !important; }
+[data-theme='theme2'] .theme1-only { display: none !important; }
+
+/* ============================================================
+   BASE STYLES
+   ============================================================ */
+
+html {
+  scroll-behavior: smooth;
+  background-color: var(--c-ink-950);
+  transition: background-color 0.2s ease;
+}
+
+body {
+  background-color: var(--c-ink-950);
+  color: var(--c-paper);
+  font-feature-settings: 'cv11', 'ss01';
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+::selection {
+  background-color: var(--c-accent);
+  color: var(--c-ink-950);
+}
+
+:focus-visible {
+  outline: 2px solid var(--c-accent);
+  outline-offset: 2px;
+}
+
+/* ---------- Scrollbar (dark-mode friendly) ---------- */
+@media (pointer: fine) {
+  ::-webkit-scrollbar {
+    width: 10px;
+    height: 10px;
+  }
+  ::-webkit-scrollbar-track {
+    background: var(--c-ink-950);
+  }
+  ::-webkit-scrollbar-thumb {
+    background: var(--c-ink-800);
+    border-radius: 9999px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: var(--c-ink-700);
+  }
+}

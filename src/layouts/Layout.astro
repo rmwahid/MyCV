@@ -10,6 +10,8 @@ interface Props {
 const identity = getIdentity();
 const contact = getContact();
 
+const webAnalyticsToken = import.meta.env.CF_WEB_ANALYTICS_TOKEN as string | undefined;
+
 const {
   title = `${identity.fullName} — ${identity.professionalTitle}`,
   description = `Portfolio of ${identity.fullName}, a ${identity.professionalTitle} based in ${contact.location}.`,
@@ -53,6 +55,17 @@ const themeBootstrap = `
 
     {/* Bootstrap theme to prevent FOUC */}
     <script is:inline set:html={themeBootstrap} />
+
+    {/* Cloudflare Web Analytics */}
+    {webAnalyticsToken && (
+        <script
+          is:inline
+          type="module"
+          src="https://static.cloudflareinsights.com/beacon.min.js"
+          data-cf-beacon={JSON.stringify({ token: webAnalyticsToken })}
+        />
+      )
+    }
   </head>
   <body class="min-h-screen antialiased">
     <slot />
